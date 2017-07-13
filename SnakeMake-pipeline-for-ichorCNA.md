@@ -3,6 +3,9 @@
 ## Description
 This workflow will run the ichorCNA pipeline starting from the BAM files and generating ichorCNA outputs. 
 
+## Link to pipeline
+[ichorCNA snakemake](https://github.com/broadinstitute/ichorCNA/tree/master/scripts/snakemake)
+
 ## Requirements
 ### Software packages or libraries
  - R-3.3
