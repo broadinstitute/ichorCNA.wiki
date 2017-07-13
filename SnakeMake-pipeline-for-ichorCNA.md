@@ -37,8 +37,14 @@ Invoking the full snakemake workflow for ichorCNA
 ```
 # show commands and workflow
 snakemake -s ichorCNA.snakefile -np
+```
+
+```
 # run the workflow locally using 5 cores
 snakemake -s ichorCNA.snakefile --cores 5
+```
+
+```
 # run the workflow on qsub using a maximum of 50 jobs. 
 # Broad UGER cluster parameters can be set directly in config/cluster.sh. 
 snakemake -s ichorCNA.snakefile --cluster-sync "qsub" -j 50 --jobscript config/cluster.sh
