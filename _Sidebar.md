@@ -2,4 +2,5 @@
 [Installation](https://github.com/broadinstitute/ichorCNA/wiki/Installation)  
 [Usage](https://github.com/broadinstitute/ichorCNA/wiki/Usage)  
 [Snakemake](https://github.com/broadinstitute/ichorCNA/wiki/SnakeMake-pipeline-for-ichorCNA)  
+[Output](https://github.com/broadinstitute/ichorCNA/wiki/Output)  
 [FAQ](https://github.com/broadinstitute/ichorCNA/wiki/FAQ)  
