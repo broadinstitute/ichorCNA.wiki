@@ -23,7 +23,7 @@ This workflow will run the ichorCNA pipeline starting from the BAM files and gen
 2. `runIchorCNA.R`
 
 ## cfDNA sample list
-The list of cfDNA samples should be defined in a YAML file.  See `config/samples.yaml` for an example.  The field `samples` must to be provided.  
+The list of cfDNA samples should be defined in a YAML file.  See `config/samples.yaml` for an example.  The field `samples` must be provided.  
 ```
 samples:
   tumor_sample_1:  /path/to/bam/tumor.bam
