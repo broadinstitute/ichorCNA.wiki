@@ -7,3 +7,4 @@ ichorCNA uses a probabilistic model, implemented as a hidden Markov model (HMM),
 The methodology and probabilistic model are described in:  
 Adalsteinsson, Ha, Freeman, et al. Scalable whole-exome sequencing of cell-free DNA reveals high concordance with metastatic tumors. (2017) Nature Communications, in press.
 
+[[images/example_gw_plot.png]]
