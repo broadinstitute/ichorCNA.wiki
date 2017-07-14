@@ -30,9 +30,9 @@
 **Tumor Fraction**  
 - Estimated fraction of tumor-derived DNA.  Equivalent to purity in bulk tumor analysis.  
 
-**Ploidy**  
+**Tumor Ploidy**  
 - Average number of copies of the tumor-derived genome.  
-    - Note that the overall sample ploidy is `2 * (1 - tumor.fraction) + tumor.fraction * ploidy` 
+    - Note that the overall sample ploidy is `2 * (1 - tumor.fraction) + tumor.fraction * tumor.ploidy` 
 
 **Subclone Fraction**  
 - Fraction of tumor-derived DNA that is subclonal
