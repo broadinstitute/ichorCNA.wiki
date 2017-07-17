@@ -38,8 +38,7 @@ Invoking the `--help` flag will print out the list of options to use.  Here, we 
                 Path to normal WIG file. Default: [NULL]
 
         --gcWig=GCWIG
-                Path to GC-content WIG file; if not provided then will use hg19 version from ichorCNA package. Default:
- [NULL]
+                Path to GC-content WIG file; if not provided then will use hg19 version from ichorCNA package. Default:[NULL]
 
         --mapWig=MAPWIG
                 Path to mappability score WIG file; if not provided then will use hg19 version from ichorCNA package. Default: [NULL]
