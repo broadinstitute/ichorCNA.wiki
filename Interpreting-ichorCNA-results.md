@@ -1,4 +1,4 @@
-### Results of ichorCNA ###
+### Primary applications of ichorCNA ###
 Cell-free DNA samples may have low amounts tumor-derived DNA that may be difficult to detect.  ichorCNA has been optimized to detect and quantify the amount of tumor DNA in plasma to answer three primary questions:
 1. Is tumor-derived DNA present in the cfDNA sample?
 
@@ -6,11 +6,16 @@ Cell-free DNA samples may have low amounts tumor-derived DNA that may be difficu
 
 3. How do we calibrate the depth of follow-up whole exome or genome sequencing?  
 
-Additionally, ichorCNA detects large-scale copy number alterations (CNAs), which can be used to characterize the genomic landscape in large cohorts. 
+Additionally, ichorCNA detects large-scale copy number alterations (CNAs), which can be used to characterize the genomic landscape in large cohorts.  
+
 4. What are the recurrent CNAs in a cohort?
 
 5. How does the genomic CNA profile of a patient change over time between longitudinal plasma samples?
 
 ### Tumor Fraction Estimates ###
+Tumor fraction (TFx) is defined as the global (genome-wide) proportion of the cell-free DNA sample that is tumor-derived; (1-TFx) is the proportion of non-tumor-derived DNA. TFx is similar to commonly used terms used for bulk tumor analyses - tumor content, tumor purity, etc. The tumor fraction estimates are shown in `<sampleID>.params.txt`, along with the tumor ploidy, subclonal fraction, and metrics for all solutions considered.  
+This value is the most important parameter used to address the first 3 questions above. 
 
-
+#### Determine the presence of tumor in cfDNA ####
+Benchmarking of ichorCNA using metastatic breast/prostate patient cfDNA and healthy donor cfDNA reveals a lower limit of sensitivity for detecting the presence of tumor to be 0.03 TFx (3%). That is, an ichorCNA-estimate of > 0.03 TFx will reliable indicate the presence of tumor for a cfDNA sample sequenced to ~0.1x whole genome coverage. An estimate of < 0.03 TFx indicates lowly detectable (below 3% but the estimate is less accurate) or absence of tumor-derived DNA. In the benchmark, at a 0.03 TFx cut-off, ichorCNA had a 91% specificity (correctly classified 20/22 healthy donors) and 95% sensitivity (classified 1125/1288 cancer patient mixtures).  
+When the data quality differs, such as sequencing coverage or overall data variance, and a cancer type that is distinctly different than breast and prostate, [manual inspection](#manual-inspection) of cases near the 0.03 TFx cutoff and/or [tuning of parameters](#tuning-parameters) is recommended.
