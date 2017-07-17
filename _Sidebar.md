@@ -3,5 +3,5 @@
 [Usage](https://github.com/broadinstitute/ichorCNA/wiki/Usage)  
 [Snakemake](https://github.com/broadinstitute/ichorCNA/wiki/SnakeMake-pipeline-for-ichorCNA)  
 [Output](https://github.com/broadinstitute/ichorCNA/wiki/Output)  
-[Interpreting Results](https://github.com/broadinstitute/ichorCNA/wiki/Interpreting-ichorCNA-results)
+[Interpreting Results](https://github.com/broadinstitute/ichorCNA/wiki/Interpreting-ichorCNA-results)  
 [FAQ](https://github.com/broadinstitute/ichorCNA/wiki/FAQ)  
