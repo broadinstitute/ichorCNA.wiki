@@ -1,9 +1,9 @@
 ## Frequently Asked Questions
-1. [How do I know if ichorCNA completed successfully?](#how-do-i-know-if-ichorcna-completed-successfully?)
-2. [How do I assess the data quality for my sample?](#how-do-i-assess-the-data-quality-for-my-sample?)
-3. [Does my cell-free DNA sample contain tumor-derived DNA?](#does-my-cell-free-dna-sample-contain-tumor-derived-dna?)
-4. [Does my cell-free DNA sample contain sufficient tumor-derived DNA to proceed with whole exome sequencing?](#does-my-sample-contain-sufficient-tumor-derived-dna-to-proceed-with-whole-exome-sequencing?)
-5. [Can ichorCNA be used on non-human ULP-WGS data?](#can-ichorcna-be-used-on-non-human-ulp-wgs-data?)
+1. [How do I know if ichorCNA completed successfully?](#how-do-i-know-if-ichorcna-completed-successfully)
+2. [How do I assess the data quality for my sample?](#how-do-i-assess-the-data-quality-for-my-sample)
+3. [Does my cell-free DNA sample contain tumor-derived DNA?](#does-my-cell-free-dna-sample-contain-tumor-derived-dna)
+4. [Does my cell-free DNA sample contain sufficient tumor-derived DNA to proceed with whole exome sequencing?](#does-my-sample-contain-sufficient-tumor-derived-dna-to-proceed-with-whole-exome-sequencing)
+5. [Can ichorCNA be used on non-human ULP-WGS data?](#can-ichorcna-be-used-on-non-human-ulp-wgs-data)
 6. []()
 
 ### How do I know if ichorCNA completed successfully?
