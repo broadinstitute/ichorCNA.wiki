@@ -25,5 +25,6 @@ When selecting cfDNA samples for standard depths of whole exome sequencing (e.g.
 ichorCNA has been tuned to be conservative and may sometimes underestimate TFx, This was a design decision that this leads to some samples with 0.05-0.09 TFx that may still be suitable for standard depth whole exome sequencing.  We recommend users perform [manual inspection](#manual-inspection) for a few of these cases in order to consider them for further sequencing.  
 For samples with lower than 0.1 TFx, additional sequencing can be calibrated to increase the power to detect mutations in whole exomes.  [[images/wes_power_curve.pdf]]  
 
+### Guidelines for Manual Inspection of Results ###
 
 
