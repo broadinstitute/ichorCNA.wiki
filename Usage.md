@@ -38,7 +38,8 @@ Invoking the `--help` flag will print out the list of options to use.  Here, we 
                 Path to normal WIG file. Default: [NULL]
 
         --gcWig=GCWIG
-                Path to GC-content WIG file; if not provided then will use hg19 version from ichorCNA package. Default: [NULL]
+                Path to GC-content WIG file; if not provided then will use hg19 version from ichorCNA package. Default:
+ [NULL]
 
         --mapWig=MAPWIG
                 Path to mappability score WIG file; if not provided then will use hg19 version from ichorCNA package. Default: [NULL]
@@ -68,8 +69,7 @@ Invoking the `--help` flag will print out the list of options to use.  Here, we 
                 PICARD sequencing coverage. Default: [NULL]
 
         --lambda=LAMBDA
-                Initial Student's t precision; must contain 4 values (e.g. c(1500,1500,1500,1500)); if not provided then will automatically use based on variance of data. Default
-: [NULL]
+                Initial Student's t precision; must contain 4 values (e.g. c(1500,1500,1500,1500)); if not provided then will automatically use based on variance of data. Default: [NULL]
 
         --lambdaScaleHyperParam=LAMBDASCALEHYPERPARAM
                 Hyperparameter (scale) for Gamma prior on Student's-t precision. Default: [3]
@@ -134,8 +134,7 @@ Invoking the `--help` flag will print out the list of options to use.  Here, we 
                 Output Directory. Default: [./]
 
         --libdir=LIBDIR
-                Script library path. Usually exclude this argument unless custom modifications have been made to the ichorCNA R package code and the user would like to source tho
-se R files. Default: [NULL]
+                Script library path. Usually exclude this argument unless custom modifications have been made to the ichorCNA R package code and the user would like to source those R files. Default: [NULL]
 
 <a name="tuning-parameters"></a>
 ## Tuning ichorCNA Parameters ## 
