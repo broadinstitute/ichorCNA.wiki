@@ -22,7 +22,8 @@ When the data quality differs, such as sequencing coverage or overall data varia
 
 #### Decision for whole exome sequencing and calibrating depth of sequencing ####
 When selecting cfDNA samples for standard depths of whole exome sequencing (e.g. mean target coverage ~150x), we recommend samples with ichorCNA estimates of > 0.1 TFx (10%).  From the benchmarking, ichorCNA correctly estimated samples with > 0.1 TFx for 91% (606/669 patient-healthy donor mixtures) and correctly estimated samples with < 0.1 TFx for 96% (613/641 mixtures).  
-For samples with lower than 0.1 TFx, additional sequencing can be calibrated to increase the power to detect mutations in whole exomes.  [[images/wes_power_curve.pdf]]
+ichorCNA has been tuned to be conservative and may sometimes underestimate TFx, This was a design decision that this leads to some samples with 0.05-0.09 TFx that may still be suitable for standard depth whole exome sequencing.  We recommend users perform [manual inspection](#manual-inspection) for a few of these cases in order to consider them for further sequencing.  
+For samples with lower than 0.1 TFx, additional sequencing can be calibrated to increase the power to detect mutations in whole exomes.  [[images/wes_power_curve.pdf]]  
 
 
 
