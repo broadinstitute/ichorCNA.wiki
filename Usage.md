@@ -24,4 +24,5 @@ Here is an example of how to launch the R script from the command line:
       --estimateNormal True --estimatePloidy True --estimateScPrevalence True \
       --scStates "c(1,3)" --txnE 0.9999 --txnStrength 10000 --outDir ./
 
-## Tuning ichorCNA Paramters ##
+<a name="tuning-parameters"></a>
+## Tuning ichorCNA Parameters ## 
