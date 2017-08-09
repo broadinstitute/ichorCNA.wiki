@@ -9,6 +9,6 @@ ichorCNA can be used to inform the presence or absence of tumor-derived DNA and 
 
 ### Publication
 The methodology and probabilistic model are described in:  
-Adalsteinsson, Ha, Freeman, et al. Scalable whole-exome sequencing of cell-free DNA reveals high concordance with metastatic tumors. (2017) Nature Communications, in press.
+Adalsteinsson, Ha, Freeman, et al. Scalable whole-exome sequencing of cell-free DNA reveals high concordance with metastatic tumors. (2017) Under review.
 
 [[images/Figure1.png]]
