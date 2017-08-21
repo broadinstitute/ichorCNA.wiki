@@ -7,11 +7,11 @@ The analysis workflow has also been written into a [Snakemake Workflow](https://
 ## Generate Read Count File
 To create a WIG file from a ULP-WGS BAM, use HMMcopy's `readCounter`.  This example would create a WIG file with 1Mb bins across all chromosomes and only include reads with a mapping quality greater than 20.  
 
-**Note:** The BAM file must be indexed and the file must have the extension `.bam.bai`. The index file should be located in the same directory as the BAM file. 
+**Note:** The BAM file must be indexed and the index file must have the extension `.bam.bai`. The index file should be located in the same directory as the BAM file. 
 
     /path/to/HMMcopy/bin/readCounter --window 1000000 --quality 20 \
     --chromosome "1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,X,Y" \
-    /path/to/my.bam > /path/to/my.wig
+    /path/to/tumor.bam > /path/to/tumor.wig
 
 ## Run ichorCNA
 The easiest way to manually run ichorCNA is to use `runIchorCNA.R` provided in the `ichorCNA/scripts/` directory. 
@@ -19,6 +19,9 @@ Here is an example of how to launch the R script from the command line:
 
     Rscript /path/to/ichorCNA/scripts/runIchorCNA.R --id tumor_sample \
       --WIG /path/to/tumor.wig --ploidy "c(2,3)" --normal "c(0.5,0.6,0.7,0.8,0.9)" --maxCN 5 \
+      --gcWig /path/to/ichorCNA/inst/extdata/gc_hg19_1000kb.wig \
+      --mapWig /path/to/ichorCNA/inst/extdata/map_hg19_1000kb.wig \
+      --centromere /path/to/ichorCNA/inst/extdata/GRCh37.p13_centromere_UCSC-gapTable.txt \
       --normalPanel /path/to/ichorCNA/inst/extdata/HD_ULP_PoN_1Mb_median_normAutosome_mapScoreFiltered_median.rds \
       --includeHOMD False --chrs "c(1:22, \"X\")" --chrTrain "c(1:22)" \
       --estimateNormal True --estimatePloidy True --estimateScPrevalence True \
