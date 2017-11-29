@@ -32,111 +32,111 @@ Invoking the `--help` flag will print out the list of options to use.  Here, we 
     Rscript runIchorCNA.R --help
     Usage: runIchorCNA.R [options]
 
-
     Options:
-        --WIG=WIG
-                Path to tumor WIG file. Required.
+	--WIG=WIG
+		Path to tumor WIG file. Required.
 
-        --NORMWIG=NORMWIG
-                Path to normal WIG file. Default: [NULL]
+	--NORMWIG=NORMWIG
+		Path to normal WIG file. Default: [NULL]
 
-        --gcWig=GCWIG
-                Path to GC-content WIG file; if not provided then will use hg19 version from ichorCNA package. Default:[NULL]
+	--gcWig=GCWIG
+		Path to GC-content WIG file; Required
 
-        --mapWig=MAPWIG
-                Path to mappability score WIG file; if not provided then will use hg19 version from ichorCNA package. Default: [NULL]
+	--mapWig=MAPWIG
+		Path to mappability score WIG file. Default: [NULL]
 
-        --normalPanel=NORMALPANEL
-                Median corrected depth from panel of normals. Default: [NULL]
+	--normalPanel=NORMALPANEL
+		Median corrected depth from panel of normals. Default: [NULL]
 
-        --exons.bed=EXONS.BED
-                Path to bed file containing exon regions. Default: [NULL]
+	--exons.bed=EXONS.BED
+		Path to bed file containing exon regions. Default: [NULL]
 
-        --id=ID
-                Patient ID. Default: [test]
+	--id=ID
+		Patient ID. Default: [test]
 
-        --centromere=CENTROMERE
-                File containing Centromere locations; if not provided then will use hg19 version from ichorCNA package. Default: [NULL]
+	--centromere=CENTROMERE
+		File containing Centromere locations; if not provided then will use hg19 version from ichorCNA package. Default: [NULL]
 
-        --rmCentromereFlankLength=RMCENTROMEREFLANKLENGTH
-                Length of region flanking centromere to remove. Default: [1e+05]
+	--rmCentromereFlankLength=RMCENTROMEREFLANKLENGTH
+		Length of region flanking centromere to remove. Default: [1e+05]
 
-        --normal=NORMAL
-                Initial normal contamination; can be more than one value if additional normal initializations are desired. Default: [0.5]
+	--normal=NORMAL
+		Initial normal contamination; can be more than one value if additional normal initializations are desired. Default: [0.5]
 
-        --scStates=SCSTATES
-                Subclonal states to consider. Default: [NULL]
+	--scStates=SCSTATES
+		Subclonal states to consider. Default: [NULL]
 
-        --coverage=COVERAGE
-                PICARD sequencing coverage. Default: [NULL]
+	--coverage=COVERAGE
+		PICARD sequencing coverage. Default: [NULL]
 
-        --lambda=LAMBDA
-                Initial Student's t precision; must contain 4 values (e.g. c(1500,1500,1500,1500)); if not provided then will automatically use based on variance of data. Default: [NULL]
+	--lambda=LAMBDA
+		Initial Student's t precision; must contain 4 values (e.g. c(1500,1500,1500,1500)); if not provided then will automatically use based on variance of data. Default: [NULL]
 
-        --lambdaScaleHyperParam=LAMBDASCALEHYPERPARAM
-                Hyperparameter (scale) for Gamma prior on Student's-t precision. Default: [3]
+	--lambdaScaleHyperParam=LAMBDASCALEHYPERPARAM
+		Hyperparameter (scale) for Gamma prior on Student's-t precision. Default: [3]
 
-        --ploidy=PLOIDY
-                Initial tumour ploidy; can be more than one value if additional ploidy initializations are desired. Default: [2]
+	--ploidy=PLOIDY
+		Initial tumour ploidy; can be more than one value if additional ploidy initializations are desired. Default: [2]
 
-        --maxCN=MAXCN
-                Total clonal CN states. Default: [7]
+	--maxCN=MAXCN
+		Total clonal CN states. Default: [7]
 
-        --estimateNormal=ESTIMATENORMAL
-                Estimate normal. Default: [TRUE]
+	--estimateNormal=ESTIMATENORMAL
+		Estimate normal. Default: [TRUE]
 
-        --estimateScPrevalence=ESTIMATESCPREVALENCE
-                Estimate subclonal prevalence. Default: [TRUE]
+	--estimateScPrevalence=ESTIMATESCPREVALENCE
+		Estimate subclonal prevalence. Default: [TRUE]
 
-        --estimatePloidy=ESTIMATEPLOIDY
-                Estimate tumour ploidy. Default: [TRUE]
+	--estimatePloidy=ESTIMATEPLOIDY
+		Estimate tumour ploidy. Default: [TRUE]
 
-        --maxFracCNASubclone=MAXFRACCNASUBCLONE
-                Exclude solutions with fraction of subclonal events greater than this value. Default: [0.7]
+	--maxFracCNASubclone=MAXFRACCNASUBCLONE
+		Exclude solutions with fraction of subclonal events greater than this value. Default: [0.7]
 
-        --maxFracGenomeSubclone=MAXFRACGENOMESUBCLONE
-                Exclude solutions with subclonal genome fraction greater than this value. Default: [0.5]
-        --minSegmentBins=MINSEGMENTBINS
-                Minimum number of bins for largest segment threshold required to estimate tumor fraction; if below this threshold, then will be assigned zero tumor fraction.
+	--maxFracGenomeSubclone=MAXFRACGENOMESUBCLONE
+		Exclude solutions with subclonal genome fraction greater than this value. Default: [0.5]
 
-        --altFracThreshold=ALTFRACTHRESHOLD
-                Minimum proportion of bins altered required to estimate tumor fraction; if below this threshold, then will be assigned zero tumor fraction. Default: [0.05]
+	--minSegmentBins=MINSEGMENTBINS
+		Minimum number of bins for largest segment threshold required to estimate tumor fraction; if below this threshold, then will be assigned zero tumor fraction.
 
-        --chrNormalize=CHRNORMALIZE
-                Specify chromosomes to normalize GC/mappability biases. Default: [c(1:22)]
+	--altFracThreshold=ALTFRACTHRESHOLD
+		Minimum proportion of bins altered required to estimate tumor fraction; if below this threshold, then will be assigned zero tumor fraction. Default: [0.05]
 
-        --chrTrain=CHRTRAIN
-                Specify chromosomes to estimate params. Default: [c(1:22)]
+	--chrNormalize=CHRNORMALIZE
+		Specify chromosomes to normalize GC/mappability biases. Default: [c(1:22)]
 
-        --chrs=CHRS
-                Specify chromosomes to analyze. Default: [c(1:22,"X")]
+	--chrTrain=CHRTRAIN
+		Specify chromosomes to estimate params. Default: [c(1:22)]
 
-        --normalizeMaleX=NORMALIZEMALEX
-                If male, then normalize chrX by median. Default: [TRUE]
+	--chrs=CHRS
+		Specify chromosomes to analyze. Default: [c(1:22,"X")]
 
-        --fracReadsInChrYForMale=FRACREADSINCHRYFORMALE
-                Threshold for fraction of reads in chrY to assign as male. Default: [0.001]
+	--normalizeMaleX=NORMALIZEMALEX
+		If male, then normalize chrX by median. Default: [TRUE]
 
-        --includeHOMD=INCLUDEHOMD
-                If FALSE, then exclude HOMD state. Useful when using large bins (e.g. 1Mb). Default: [FALSE]
+	--fracReadsInChrYForMale=FRACREADSINCHRYFORMALE
+		Threshold for fraction of reads in chrY to assign as male. Default: [0.001]
 
-        --txnE=TXNE
-                Self-transition probability. Increase to decrease number of segments. Default: [0.9999999]
+	--includeHOMD=INCLUDEHOMD
+		If FALSE, then exclude HOMD state. Useful when using large bins (e.g. 1Mb). Default: [FALSE]
 
-        --txnStrength=TXNSTRENGTH
-                Transition pseudo-counts. Exponent should be the same as the number of decimal places of --txnE. Default: [1e+07]
+	--txnE=TXNE
+		Self-transition probability. Increase to decrease number of segments. Default: [0.9999999]
 
-        --plotFileType=PLOTFILETYPE
-                File format for output plots. Default: [pdf]
+	--txnStrength=TXNSTRENGTH
+		Transition pseudo-counts. Exponent should be the same as the number of decimal places of --txnE. Default: [1e+07]
 
-        --plotYLim=PLOTYLIM
-                ylim to use for chromosome plots. Default: [c(-2,2)]
+	--plotFileType=PLOTFILETYPE
+		File format for output plots. Default: [pdf]
 
-        --outDir=OUTDIR
-                Output Directory. Default: [./]
+	--plotYLim=PLOTYLIM
+		ylim to use for chromosome plots. Default: [c(-2,2)]
 
-        --libdir=LIBDIR
-                Script library path. Usually exclude this argument unless custom modifications have been made to the ichorCNA R package code and the user would like to source those R files. Default: [NULL]
+	--outDir=OUTDIR
+		Output Directory. Default: [./]
+
+	--libdir=LIBDIR
+		Script library path. Usually exclude this argument unless custom modifications have been made to the ichorCNA R package code and the user would like to source those R files. Default: [NULL]
 
 <a name="tuning-parameters"></a>
 ## Tuning ichorCNA Parameters ## 
