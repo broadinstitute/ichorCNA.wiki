@@ -3,7 +3,7 @@ For samples that are expected to have lower than 5% tumor fraction, it may be he
 
 1. Initialize tumor fraction parameter  
 `--normal "c(0.95, 0.99, 0.995, 0.999)"`  
-Initialize the non-tumor (1 minus tumor fraction) to expected values, such as 5%, 1%, 0.5%. ichorCNA will still estimate the tumor fraction but having these initial starting values can help the EM step find better global optima.  
+Initialize the non-tumor (1 minus tumor fraction) to expected values, such as 5%, 1%, 0.5%, 0.1%. ichorCNA will still estimate the tumor fraction but having these initial starting values can help the EM step find better global optima.  
 
 1. Set initial ploidy to diploid  
 `--ploidy "c(2)"`  
