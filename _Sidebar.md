@@ -1,6 +1,7 @@
 [Home](https://github.com/broadinstitute/ichorCNA/wiki)  
 [Installation](https://github.com/broadinstitute/ichorCNA/wiki/Installation)  
 [Usage](https://github.com/broadinstitute/ichorCNA/wiki/Usage)  
+[Parameter Tuning](https://github.com/broadinstitute/ichorCNA/wiki/Parameter-tuning-and-settings)  
 [Snakemake](https://github.com/broadinstitute/ichorCNA/wiki/SnakeMake-pipeline-for-ichorCNA)  
 [Output](https://github.com/broadinstitute/ichorCNA/wiki/Output)  
 [Interpreting Results](https://github.com/broadinstitute/ichorCNA/wiki/Interpreting-ichorCNA-results)  
