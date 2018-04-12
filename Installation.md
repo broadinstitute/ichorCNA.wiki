@@ -28,5 +28,6 @@ Manual installation
         R CMD INSTALL ichorCNA   
        
 # HMMcopy (for readCounter) 
-Install the HMMcopy suite from <http://shahlab.ca/projects/hmmcopy_utils/>  
+Install the HMMcopy suite from <http://shahlab.ca/projects/hmmcopy_utils/> or <https://github.com/shahcompbio/hmmcopy_utils> . 
     Please follow instructions on the HMMcopy website.
+    
