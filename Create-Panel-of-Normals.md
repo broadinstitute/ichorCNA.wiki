@@ -1,3 +1,5 @@
+ichorCNA can be run **without** any reference samples and a panel of normals is **not** necessary for analysis with ichorCNA. However, if you choose, you can use a normal reference or a panel of normals.
+
 ## Panel of Normals Purpose
 We provide a panel of normals (PoN) with ichorCNA but generating your own using samples that were processed and sequenced similarly to your cancer patient cfDNA samples may reduce noise and improve accuracy.  These data help to further normalize the cancer patient cfDNA to correct for systematic biases arising from library construction, sequencing platform, and cfDNA-specific artifacts.  We also provide an R script to generate a PoN with your own cfDNA lowpass samples.
 
