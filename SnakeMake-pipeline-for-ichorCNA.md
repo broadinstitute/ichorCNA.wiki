@@ -23,7 +23,7 @@ This workflow will run the ichorCNA pipeline starting from the BAM files and gen
 2. `runIchorCNA.R`
 
 ## cfDNA sample list
-The list of cfDNA samples should be defined in a YAML file.  See `config/samples.yaml` for an example.  The field `samples` must be provided.  
+The list of cfDNA samples should be defined in a YAML file.  See `config/samples.yaml` for an example.  The field `samples` must be provided. 
 ```
 samples:
   tumor_sample_1:  /path/to/bam/tumor.bam
@@ -51,6 +51,12 @@ snakemake -s ichorCNA.snakefile --cluster-sync "qsub" -j 50 --jobscript config/c
 ```
 
 ## Modifying ichorCNA parameters in config.yaml ##
+For hg38, please use `config_hg38.yaml`.  
+It has paths to reference files specific for hg38. The chromosome naming style is set for UCSC (e.g. "chr1"). Users can set this so that the output can be UCSC or NCBI style. The input files, including tumor and normal wigs, `ichorCNA_normalPanel`, `ichorCNA_gcWig`, `ichorCNA_mapWig`, `ichorCNA_centromere`, `ichorCNA_exons` files can be in any style.  Also, the `ichorCNA_chrs` and `ichorCNA_chrTrain` settings in the config file can be in any style.
+```
+ichorCNA_genomeStyle: UCSC # sets output chromosome naming style
+```
+
 Setting chromosomes and bin size to analyze. The bin size should be adjusted to account for sequencing coverage - larger bin sizes for lower coverage. Currently, 1Mb is used for 0.1x coverage.
 ```
 chrs:
