@@ -20,4 +20,10 @@ Use the `createPanelOfNormals.R` script provided in the `scripts` directory to g
         --centromere /path/to/centromeres_file.txt \
         --outfile base_outfile_name
 
+- `--filelist /path/to/wig_files.txt` - file containing a list of the paths to all the normals in the panel to analyze
+- `--gcWig /path/to/gc.wig` - GC Wig file for reference genome (e.g. [ichorCNA/inst/extdata/gc_hg38_1000kb.wig](ichorCNA/inst/extdata/gc_hg38_1000kb.wig))
+- `--mapWig /path/to/map.wig` - Mappabiliy Wig file for reference genome (e.g. [ichorCNA/inst/extdata/map_hg38_1000kb.wig](ichorCNA/inst/extdata/map_hg38_1000kb.wig))
+- `--centromere /path/to/centromeres_file.txt` - File containing Centromere locations (e.g. [GRCh38.GCA_000001405.2_centromere_acen.txt](GRCh38.GCA_000001405.2_centromere_acen.txt))
+- `--exons.bed` - Can be used if uses which to generate a panel for targeted sequences such as exome capture.
+
 When you run ichorCNA, you can pass the `.rds` output file in using the `--normalPanel` option to normalize your sample using the PoN.
