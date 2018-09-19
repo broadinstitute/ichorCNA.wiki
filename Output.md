@@ -65,4 +65,4 @@ Genome wide plots represent the log2 ratio copy number for each bin in the genom
 - 3 copies = brown
 - 4+ copies = red  
 
-The segment medians are also plotted as horizontal lines.  A light green segment represents a subclonal prediction.  The estimated tumor fraction and ploidy is printed at the top of the plot as well.  To get more details for a particular segment, look in the `<sampleID>.seg` or `<sampleID>.seg.txt` file.  For specific values for each data point, look in the `<sampleID>.cna.seg` file.
+The segment medians are also plotted as horizontal lines with the same color as the event itself if it is predicted to be clonal.  A light green segment represents a subclonal prediction.  The estimated tumor fraction and ploidy is printed at the top of the plot as well.  To get more details for a particular segment, look in the `<sampleID>.seg` or `<sampleID>.seg.txt` file.  For specific values for each data point, look in the `<sampleID>.cna.seg` file.
