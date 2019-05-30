@@ -13,14 +13,15 @@ Manual installation
 
         git clone git@github.com:broadinstitute/ichorCNA.git  
  
-2. Install R dependencies (in R)  
+2. Install R dependencies (in R-3.6.0 or later)  
 
         ## install from CRAN
-        install.packages("plyr") # version > 1.8.4
+        install.packages("plyr") 
         ## install packages from
         source("https://bioconductor.org/biocLite.R")
-        biocLite("HMMcopy") # version >= 1.14.0
-        biocLite("GenomeInfoDb") # version >= 1.8.7 
+        BiocManager::install("HMMcopy")  
+        BiocManager::install("GenomeInfoDb")  
+        BiocManager::install("GenomicRanges")  
 
 3. Install the ichorCNA R package  
 
