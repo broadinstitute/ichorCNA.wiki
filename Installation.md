@@ -4,7 +4,7 @@ Using R devtools
 
     install.packages("devtools")
     library(devtools)
-    install_github("broadinstitute/ichorCNA", "--no-docs")
+    install_github("broadinstitute/ichorCNA")
 
 ### Option 2
 Manual installation  
